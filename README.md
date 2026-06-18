@@ -38,3 +38,10 @@ Before physical deployment, this system was fully stress-tested on the Wokwi sim
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+## Contributors
+**Tuba Naushad**  
+**Khadija Sehar**  
+**Tahir Ali**
