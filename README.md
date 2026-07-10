@@ -34,6 +34,8 @@ Before physical deployment, this system was fully stress-tested on the Wokwi sim
 * **Virtual Prototyping Link:** [View Wokwi Simulation](https://wokwi.com/projects/462242879931843585)
 * *Note: In the simulated environment, tactile pushbuttons simulate the IR sensor sequences, and a servo motor is deployed to visualize the active PWM duty cycles.*
 
+<img width="450" height="auto" alt="Physical Hardware Setup" src="https://github.com/user-attachments/assets/37a121e3-7df1-4680-96de-37cea51eebaf" />
+
 ---
 
 ## License
@@ -42,6 +44,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 ## Contributors
-**Tuba Naushad**  
-**Khadija Sehar**  
-**Tahir Ali**
+[Tuba Naushad](https://linkedin.com/in/tuba-naushad-6a4552253)   
+[Khadija Sehar](https://linkedin.com/in/khadija17)  
+[Tahir Ali](linkedin.com/in/-tahirali)  
