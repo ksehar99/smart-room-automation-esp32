@@ -46,4 +46,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Contributors
 [Tuba Naushad](https://linkedin.com/in/tuba-naushad-6a4552253)   
 [Khadija Sehar](https://linkedin.com/in/khadija17)  
-[Tahir Ali](linkedin.com/in/-tahirali)  
+[Tahir Ali](https://linkedin.com/in/-tahirali)  
